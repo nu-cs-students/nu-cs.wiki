@@ -1,12 +1,10 @@
+# NU CS Department
+* Department Staff, roles and responsibilities
+
+#Forms and Documents
+* How to get reimbursed
+
 # CSPAC
 * About Us
-* Members
+* Upcoming events
 
-# Events
-test
-
-## Calendar
-test
-
-## Past Events
-test
