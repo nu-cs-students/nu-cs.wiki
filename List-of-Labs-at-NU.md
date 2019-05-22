@@ -2,4 +2,4 @@
 
   **PI: Bryan Pardo**
 
-  Website: [http://music.cs.northwestern.edu](music.cs.northwestern.edu)
+  Website: [http://music.cs.northwestern.edu](http://music.cs.northwestern.edu)
