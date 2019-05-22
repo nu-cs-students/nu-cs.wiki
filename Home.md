@@ -4,7 +4,7 @@ To edit this wiki, you will need a github account. Once you have one, you can ed
 
 # What this wiki is for
 
-This wiki is for collecting institutional knowledge about Northwestern University's Computer Science department, Technology and Social Behavior (TSB) program, and Learning Science and CS program. 
+This wiki is for collecting institutional knowledge about Northwestern University's Computer Science department, Technology and Social Behavior (TSB) program, and Learning Science and CS (LS+CS) program. 
 
 # Who this wiki is for
 
