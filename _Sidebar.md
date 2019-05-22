@@ -7,6 +7,5 @@
 * [Reimbursements](https://github.com/nu-cspac/nu-cs-wiki/wiki/Reimbursements)
 
 # CSPAC
-* About Us
+* [About Us](https://github.com/nu-cspac/nu-cs/wiki/CSPAC)
 * Upcoming events
-
