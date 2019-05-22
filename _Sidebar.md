@@ -1,11 +1,6 @@
 # CSPAC
-test
-
 * About Us
-test test 
-
-## Members
-test
+* Members
 
 # Events
 test
