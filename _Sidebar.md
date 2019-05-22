@@ -4,6 +4,7 @@
 
 # Forms and Documents
 * How to get reimbursed
+[Reimbursements](https://github.com/nu-cspac/nu-cs-wiki/wiki/Reimbursements)
 
 # CSPAC
 * About Us
