@@ -1,0 +1,1 @@
+This is the people and responsibilities of the Staff of the CS department
