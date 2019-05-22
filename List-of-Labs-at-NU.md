@@ -9,3 +9,7 @@
   **PI: Uri Wilensky**
 
   Website: [https://ccl.northwestern.edu/](https://ccl.northwestern.edu/)
+
+* Database Lab
+
+  **PI: Jennie Rogers**
