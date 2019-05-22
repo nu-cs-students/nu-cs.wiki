@@ -1,3 +1,4 @@
+# Home
 # NU CS Department
 * Department Staff, roles and responsibilities
 * Labs
