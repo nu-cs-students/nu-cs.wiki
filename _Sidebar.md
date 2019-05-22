@@ -1,6 +1,6 @@
 # Home
 # NU CS Department
-* Department Staff, roles and responsibilities
+* [Department Staff, roles and responsibilities](https://github.com/nu-cspac/nu-cs/wiki/CS-Staff)
 * [Labs](https://github.com/nu-cspac/nu-cs-wiki/wiki/List-of-Labs-at-NU)
 
 # Forms and Documents
@@ -9,5 +9,4 @@
 # CSPAC
 * About Us
 * Upcoming events
-
 
