@@ -15,5 +15,7 @@
   **PI: Jennie Rogers**
 
 * Comp Photo Lab
+
   **PI: Ollie Cossairt**
+
   website: [https://compphotolab.northwestern.edu/](https://compphotolab.northwestern.edu/)
