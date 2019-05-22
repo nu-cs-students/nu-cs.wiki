@@ -8,4 +8,4 @@ This wiki is for collecting institutional knowledge about Northwestern Universit
 
 # Who this wiki is for
 
-Any NU CS, CS+LS, or TSB PhD students or faculty are welcome to edit and curate this wiki. This is a resource for you.
+Any NU CS, CS+LS, or TSB PhD students, faculty, and staff are welcome to edit and curate this wiki. This is a resource for us as a community.
