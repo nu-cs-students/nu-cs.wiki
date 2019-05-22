@@ -1,7 +1,7 @@
 # CSPAC
 test
 
-## About Us
+* About Us
 test test 
 
 ## Members
