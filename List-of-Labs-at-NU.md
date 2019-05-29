@@ -22,6 +22,6 @@
 
 * Delta Lab
 
-  ** PIs: Haoqi Zhang, Nell O'Rourke, Liz Gerber, Matt Easterday**
+  **PIs: Haoqi Zhang, Nell O'Rourke, Liz Gerber, Matt Easterday**
 
   website:  [http://delta.northwestern.edu/](http://delta.northwestern.edu/)
