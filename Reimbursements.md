@@ -6,4 +6,4 @@ In order to get reimbursed, you need these things:
 
 The receipt can be either digital or physical. The chart string is tied to whomever is providing the funds (e.g. your advisor, or CSPAC). If you don't know that chart string, you can provide the funding source (e.g. advisor name and grant).
 
-Unless otherwise stated, reimbursements run through Brittani Williams (britanni.williams@northwestern.edu). Check the NU CS Staff page for updates.
+Unless otherwise stated, reimbursements run through Brittani Williams. Check the NU CS Staff page for updates.
