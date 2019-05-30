@@ -2,7 +2,7 @@
 # NU CS Department
 * [Department Staff, roles and responsibilities](https://github.com/nu-cspac/nu-cs/wiki/CS-Staff)
 * [Labs](https://github.com/nu-cspac/nu-cs-wiki/wiki/List-of-Labs-at-NU)
-* [Qualifying Exams]
+* [Qualifying Exams](https://github.com/nu-cspac/nu-cs/wiki/Qualifying-Exams)
 
 # Forms and Documents
 * [Reimbursements](https://github.com/nu-cspac/nu-cs-wiki/wiki/Reimbursements)
