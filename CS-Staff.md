@@ -1,1 +1,1 @@
-This is the people and responsibilities of the Staff of the CS department
+Please see the [CS Department page](https://www.mccormick.northwestern.edu/computer-science/people/staff.html)
