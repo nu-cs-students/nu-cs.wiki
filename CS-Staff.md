@@ -1,1 +1,1 @@
-Please see the [CS Department page](https://www.mccormick.northwestern.edu/computer-science/people/staff.html)
+Please see the info on [CS Department Website](https://www.mccormick.northwestern.edu/computer-science/people/staff.html)
