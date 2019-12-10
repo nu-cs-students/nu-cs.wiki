@@ -12,3 +12,6 @@
 # CSPAC
 * [About Us](https://github.com/nu-cspac/nu-cs/wiki/CSPAC)
 * Upcoming events
+
+# NU resources
+* [Parenting resources](https://github.com/nu-cspac/nu-cs/wiki/Parenting-resources-for-NU-students)
