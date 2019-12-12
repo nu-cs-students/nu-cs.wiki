@@ -13,5 +13,6 @@
 * [About Us](https://github.com/nu-cspac/nu-cs/wiki/CSPAC)
 * Upcoming events
 
-# NU resources
-* [Parenting resources](https://github.com/nu-cspac/nu-cs/wiki/Parenting-resources-for-NU-students)
+# Resources
+* [NU Parenting resources](https://github.com/nu-cspac/nu-cs/wiki/Parenting-resources-for-NU-students)
+* [Fellowship Information](https://www.cs.cmu.edu/~gradfellowships/)
