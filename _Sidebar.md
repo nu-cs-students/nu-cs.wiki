@@ -1,4 +1,5 @@
-# Home
+[Home](https://github.com/nu-cspac/nu-cs/wiki)
+
 # CS Policies
 * [Qualifying Exams](https://github.com/nu-cspac/nu-cs/wiki/Qualifying-Exams)
 * [English Proficiency Requirement for International Student](https://github.com/nu-cspac/nu-cs/wiki/English-Proficiency-Requirement-for-International-Student)
