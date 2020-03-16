@@ -44,6 +44,7 @@ The individual steps to complete are as follows:
    1. Upload the combined/annotated pdf
    2. Find the [USGSA standard per-diem rate](https://www.gsa.gov/travel/plan-book/per-diem-rates) for your travel area, print the page to a PDF, and upload that as well as a separate attachment
       1. Ensure that your total expenses per day on food are below the USGA limit for food and incidentals
+   3. If you attended a conference, print the conference schedule to a PDF and attach that as well.
 10. Click "Accounting Defaults"
     1. Enter the same contents of the "GL Unit" field into "PC Bus Unit" 
     2. If you know the chartstring, it looks something like this:
