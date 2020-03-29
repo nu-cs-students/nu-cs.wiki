@@ -12,3 +12,6 @@
 ## Misc resources
 * [NU Parenting resources](https://github.com/nu-cspac/nu-cs/wiki/Parenting-resources-for-NU-students)
 * [Fellowship Information](https://www.cs.cmu.edu/~gradfellowships/)
+
+## Funding and finances
+* [Scholarships and taxes](https://github.com/nu-cspac/nu-cs/wiki/Scholarships-and-taxes)
