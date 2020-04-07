@@ -8,6 +8,7 @@
 ## CSPAC
 * [About CSPAC](http://cspac.cs.northwestern.edu/)
 * [CSPAC members](https://github.com/nu-cspac/nu-cs/wiki/CSPAC-members)
+* [CSPAC activity log](https://github.com/nu-cspac/nu-cs/wiki/CSPAC-Activity-Log)
 
 ## Misc resources
 * [NU Parenting resources](https://github.com/nu-cspac/nu-cs/wiki/Parenting-resources-for-NU-students)
