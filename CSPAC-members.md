@@ -1,4 +1,4 @@
-Interested in joining CSPAC? Send us an email at `cspac@cs.northwestern.edu`!
+Interested in joining CSPAC? Send us an email at `cspac@u.northwestern.edu`!
 
 # Current Members
 * Ettore M. G. Trainiti
