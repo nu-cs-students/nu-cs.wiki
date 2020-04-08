@@ -9,7 +9,7 @@
 * [About CSPAC](http://cspac.cs.northwestern.edu/)
 * [CSPAC members](https://github.com/nu-cspac/nu-cs/wiki/CSPAC-members)
 * [CSPAC activity log](https://github.com/nu-cspac/nu-cs/wiki/CSPAC-Activity-Log)
-
+## Spring 2020 Remote TA Resources
 ## Misc resources
 * [NU Parenting resources](https://github.com/nu-cspac/nu-cs/wiki/Parenting-resources-for-NU-students)
 * [Fellowship Information](https://www.cs.cmu.edu/~gradfellowships/)
