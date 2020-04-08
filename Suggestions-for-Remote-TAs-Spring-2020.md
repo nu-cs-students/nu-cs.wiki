@@ -1,5 +1,6 @@
 # Zoom Office hours
 ## Useful Guides
+
 ﻿### [Frictionless Zoom Teleconferencing](https://docs.google.com/document/d/1ehsGO_lKjlyZF3uEUwgdmPCrTLUvkEy06NdFlm24wWE/edit)
 
 
