@@ -1,11 +1,11 @@
 # Zoom Office hours
 ## Useful Guides
-﻿[Frictionless Zoom Teleconferencing](https://docs.google.com/document/d/1ehsGO_lKjlyZF3uEUwgdmPCrTLUvkEy06NdFlm24wWE/edit)
+﻿### [Frictionless Zoom Teleconferencing](https://docs.google.com/document/d/1ehsGO_lKjlyZF3uEUwgdmPCrTLUvkEy06NdFlm24wWE/edit)
 
 
-[Online Lecture/Classes Guide](https://docs.google.com/document/d/10pFoWzhZppuV1Ri1RmpCUR-30n354-DDjObettdHN_s/edit)
+### [Online Lecture/Classes Guide](https://docs.google.com/document/d/10pFoWzhZppuV1Ri1RmpCUR-30n354-DDjObettdHN_s/edit)
 
-
+## General Notes
 * TAs should set up their own meetings so they can be the host. This allows them to customize the settings for the meeting.
 * Setup persistent zoom URL for OH: https://support.zoom.us/hc/en-us/articles/201362843-Personal-meeting-ID-PMI-and-personal-link
 * Allow only authenticated users. Potentially set a password - make sure that the password is easy and well broadcasted to all students.
