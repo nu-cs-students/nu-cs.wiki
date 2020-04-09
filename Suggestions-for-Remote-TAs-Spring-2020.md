@@ -1,26 +1,27 @@
 # Zoom Office hours
 ## Useful Guides
 
+Below are several guides with helpful tips about using zoom effectively. Below each link is a brief summary of key takeaways.
 
 ### [Frictionless Zoom Teleconferencing](https://docs.google.com/document/d/1ehsGO_lKjlyZF3uEUwgdmPCrTLUvkEy06NdFlm24wWE/edit)
 
 
 
-* Having a single persistent link that is open to anyone from Northwestern makes minimal barrier to entry
-* For poor connections, try sharing video but using cellular for audio
-* You can get a persistent link to create a meeting with you (a “personal meeting id”) by [logging in to your zoom profile](https://northwestern.zoom.us/) and looking under “Personal Meeting ID”
+* Having a single persistent link that is open to anyone from Northwestern makes minimal barrier to entry.
+* For poor connections, try sharing video but using cellular for audio.
+* You can get a persistent link to create a meeting with you (a “personal meeting id”) by [logging in to your zoom profile](https://northwestern.zoom.us/) and looking under “Personal Meeting ID”.
 
 
 ### [Online Lecture/Classes Guide](https://docs.google.com/document/d/10pFoWzhZppuV1Ri1RmpCUR-30n354-DDjObettdHN_s/edit)
-* Suggests acquiring a headset
+* Suggests acquiring a headset for optimal audio quality.
 * You want your voice to sound not just intelligible but crystal clear (like a radio broadcast); this will reduce students’ listening fatigue and keep them engaged throughout a long lecture.
 
 
 
 ### [Chat Protocol for Remote Lectures](https://www.spinellis.gr/blog/20200406/)
 
-* A chat protocol in the Zoom chat for question and answers during lecture
-* Enables queueing of questions, helps lecturer manage questions in an online fashion
+* A chat protocol in the Zoom chat for question and answers during lecture can allow for effective interactions.
+* The suggested protocol enables queueing of questions.
 
 
 
@@ -33,8 +34,8 @@
 * The zoom whiteboard can be an effective method for sharing equations, drawings, and diagrams.  
 
 
-### Caveats
-* Recording a zoom meeting records *everything* in the meeting, including student video and voice. Thus, recording an office hour session may be consent issues that you should consider before recording office hours.
+### Caveats to be aware of.
+* Recording a zoom meeting records *everything* in the meeting, including student video and voice. Thus, recording an office hour session may entail consent issues that you should consider before recording office hours.
 
 # Proposed Teaching Modalities
 
