@@ -88,3 +88,6 @@ We believe that no single one of these methods works well for all students, so w
 #### Suggestions for Students to follow
 * Keep your audio and video muted at all times, unless you’re asking a question.
 * To ask a questions, use the “raise hand” feature of zoom. Raising a hand will send a pop-up to the meeting host.
+
+# Credits
+This document is a combination of notes shared by Sara Sood, Steve Tarzia, Vincent St-Amour. 
