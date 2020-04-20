@@ -1,6 +1,9 @@
 In the spirit of transparency, CSPAC maintains this log tracking the recent activities of CSPAC on a quarterly basis.
 The log is in reverse chronological order (most recent quarter at the top).
 
+# Spring 2020
+- Raise international student funding concerns (due to Covid-19) with the department
+
 # Winter 2020
 - Followed up with Graduate Enhancement Committee about conclusions from a meeting last quarter; we also raised additional concerns brought to us by graduate students, including:
   - PhD student teaching staff wages
