@@ -5,8 +5,11 @@
 * [English Proficiency Requirement for International Student](https://github.com/nu-cspac/nu-cs/wiki/English-Proficiency-Requirement-for-International-Student)
 * [Reimbursements](https://github.com/nu-cspac/nu-cs-wiki/wiki/Reimbursements)
 
-## Courses
-
+## Advising guides
+* [Picking advisors](https://github.com/nu-cspac/nu-cs/wiki/Picking-advisors)
+* [Managing your advisor](https://github.com/nu-cspac/nu-cs/wiki/Managing-your-advisor-and-what-to-expect-from-them)
+* [What to do when your advising relationship isn't working](https://github.com/nu-cspac/nu-cs/wiki/What-to-do-when-your-advising-relationship-isn't-working)
+* [Unacceptable behavior from advisors](https://github.com/nu-cspac/nu-cs/wiki/Unacceptable-behavior-from-advisors)
 
 ## CSPAC
 * [About CSPAC](http://cspac.cs.northwestern.edu/)
