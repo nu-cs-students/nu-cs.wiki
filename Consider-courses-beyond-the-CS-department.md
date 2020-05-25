@@ -2,6 +2,8 @@ Courses can be great opportunities to broaden your perspective and learn about t
 In particular, many of the other departments at NU offer courses that might be useful to you as a CS PhD student.
 Below is a list of courses offered by other departments that fellow students have recommended.
 
+Note also that the NU academic catalog ([undergrad](https://catalogs.northwestern.edu/undergraduate/courses-az/) and [graduate](https://catalogs.northwestern.edu/tgs/courses-az/)) can be searched with keywords to find relevant courses across the university.
+
 ## Industrial Engineering
 - [the Industrial Engineering curriculum](https://www.mccormick.northwestern.edu/industrial/academics/courses/) offers a wide range of courses in optimization, statistics, and machine learning
 
