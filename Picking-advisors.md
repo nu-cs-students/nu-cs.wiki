@@ -11,3 +11,10 @@ Concretely, if you are a first year student, we suggest that you:
    - The page on [managing your advisor and what to expect from them](https://github.com/nu-cspac/nu-cs/wiki/Managing-your-advisor-and-what-to-expect-from-them) may be a useful resource as you try working with different faculty to gauge how well you work with them.
 
 One good way to learn about what faculty in the department are doing and start discussions with them is to take the Introduction to Graduate Studies course offered in the fall quarter every year.
+
+### Getting involved in research as soon as possible
+Whether you undertake the suggested rotation plan or not, it is critical to get involved in publishable research as soon as possible.
+This is the only way to start learning how to do research, and doing it early will help you understand what kind of research you like doing before feeling committed to some project, area, or advisor.
+
+Concretely, one good way to get a flavor of research (with an advisor or in an area) is to start by getting involved in a project with a clear publishing goal and timeline.
+In particular, when thinking about how to start working with your adviser (rotation or not), ask them to participate in a project that they are aiming to publish, rather than some kind of "pilot" or "starter" project.
