@@ -13,6 +13,7 @@
 * [Productivity and Covid-19](https://github.com/nu-cspac/nu-cs/wiki/Productivity-and-Covid-19)
 
 ## Misc resources
+* [Mental health resources](https://github.com/nu-cspac/nu-cs/wiki/Mental-health-resources)
 * [NU Parenting resources](https://github.com/nu-cspac/nu-cs/wiki/Parenting-resources-for-NU-students)
 * [Posting research advertisements](https://github.com/nu-cspac/nu-cs/wiki/Research-and-collaboration-advertisements)
 * [Spring 2020 Remote TA Guide](https://github.com/nu-cspac/nu-cs/blob/master/guides/remote-teaching.md)
