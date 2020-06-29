@@ -3,7 +3,15 @@ The log is in reverse chronological order (most recent quarter at the top).
 
 # Spring 2020
 - Raise international student funding concerns (due to Covid-19) with the department
-- Start building wiki resources on advising
+- Add wiki resources on advising, TAing and productivity under Covid-19, mental health resources, and more (see the navigation bar!)
+- Run elections and welcomed four new board members
+- Run CSPAC diversity survey
+- Help kickstart [CSSI](https://watsup.cs.northwestern.edu/cssi.html)
+- Invite all current students to the CS slack
+- CS universal 1 year support letter
+- Run two town halls (notes from the latest [available here](https://docs.google.com/document/d/1zD0pGYVtUtyd3XvvW2tuPSbk3QUC-U7twUAIXZUo-BE/edit?usp=sharing))
+- Meeting and collaborating with Diversity and Graduate Program Enhancement committees
+- Push for the graduate manual to be completed
 
 # Winter 2020
 - Followed up with Graduate Enhancement Committee about conclusions from a meeting last quarter; we also raised additional concerns brought to us by graduate students, including:
@@ -15,7 +23,7 @@ The log is in reverse chronological order (most recent quarter at the top).
   - Meeting spaces for CSPhD students
 - Planned for another google Event (postponed due to social distancing)
 - Hosted the mentoring panel and published notes on the discussion
-- Completely revised the CSPAC constitution to reflect our new focus
+- Completely revised the [CSPAC constitution](https://github.com/nu-cspac/constitution) to reflect our new focus
 - Started a diversity task force investigating diversity issues in the department
   - Met with Diversity Committee
   - Started drafting a survey for PhD students' experiences wrt diversity
