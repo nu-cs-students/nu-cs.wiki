@@ -1,13 +1,17 @@
 Interested in joining CSPAC? Send us an email at `cspac@u.northwestern.edu`!
 
 # Current Members
-* Ettore M. G. Trainiti
-* Nick LaGrassa
 * Stephanie Jones
 * Lukas Lazarek
-* Madhav Suresh
+* Aravind Reddy
+* JaCoya Thompson
+* Maryam Hedayati
+* Paula Kayongo
 
 # Past Members
+* Madhav Suresh
+* Ettore M. G. Trainiti
+* Nick LaGrassa
 * Scott Cambo
 * Jamie Gorson
 * German Espinosa
