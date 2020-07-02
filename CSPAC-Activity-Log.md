@@ -7,7 +7,6 @@ The log is in reverse chronological order (most recent quarter at the top).
 - Run elections and welcomed four new board members
 - Run CSPAC diversity survey
 - Help kickstart [CSSI](https://watsup.cs.northwestern.edu/cssi.html)
-- Invite all current students to the CS slack
 - CS universal 1 year support letter
 - Run two town halls (notes from the latest [available here](https://docs.google.com/document/d/1zD0pGYVtUtyd3XvvW2tuPSbk3QUC-U7twUAIXZUo-BE/edit?usp=sharing))
 - Meeting and collaborating with Diversity and Graduate Program Enhancement committees
