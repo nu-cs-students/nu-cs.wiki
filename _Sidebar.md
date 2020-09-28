@@ -11,6 +11,7 @@
 * [What to do when your advising relationship isn't working](https://github.com/nu-cspac/nu-cs/wiki/What-to-do-when-your-advising-relationship-isn't-working)
 * [Unacceptable behavior from advisors](https://github.com/nu-cspac/nu-cs/wiki/Unacceptable-behavior-from-advisors)
 * [Productivity and Covid-19](https://github.com/nu-cspac/nu-cs/wiki/Productivity-and-Covid-19)
+* [Productivity]((https://github.com/nu-cspac/nu-cs/wiki/Productivity)
 
 ## Misc resources
 * [Mental health resources](https://github.com/nu-cspac/nu-cs/wiki/Mental-health-resources)

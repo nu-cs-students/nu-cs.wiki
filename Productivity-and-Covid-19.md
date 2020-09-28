@@ -18,8 +18,3 @@ Things he’s been trying with his students
 - Keep communicating, showing up to a meeting and having nothing done is OK. Not showing up is worse than getting nothing done, as you don't get a chance to discuss next steps and adjustments, and you may feel guilty.
 - Try to keep a set of scheduled meetings, if everyone is not showing up, then reduce the number of meetings or the duration
 - Make a shared timeline / long term and short term goals, in a google doc with your advisor, and take a look at this every-time you meet, this keeps you on the same page. Don't feel guilty about moving milestones – this happens anyway, it is research after all! If you are not failing then you are not being ambitious enough. [Here is a template](https://docs.google.com/document/d/1NXWFJIiQGOSGT_EFLei5GooQCm9fKHsCu-FMlQ1QF10/edit?usp=sharing) that you can copy and adapt to try it out!
-
-We also received a couple of resources from Jack Tumblin. He told us that they came up in a discussion with Jennie Rogers. According to him, these resources are "a gold-mine of the sort of advice I desperately needed as a grad student":
-
-* Nick Feamster's article ["Time Management Tactics for Unstructured Work"](https://medium.com/great-research/time-management-and-productivity-tactics-for-unstructured-work-ab269a9d2cc4)
-* And [Ernst’s big collection of guides](https://homes.cs.washington.edu/~mernst/advice/#all-students): (includes the ‘progress/status report’ page Jennie recommended)
