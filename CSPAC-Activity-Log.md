@@ -1,6 +1,15 @@
 In the spirit of transparency, CSPAC maintains this log tracking the recent activities of CSPAC on a quarterly basis.
 The log is in reverse chronological order (most recent quarter at the top).
 
+# Summer 2020
+- Contribute to the updated graduate manual
+- Organize townhalls (07/17/2020, 08/12/2020)
+- Organize faculty panels (08/26/2020)
+- Launch peer matching program
+- Work with diversity committee to address student concerns around department climate and inclusion highlighted by our diversity survey
+- Help organize new student orientation
+- Collaborating with industry to offer panels and tech talks
+
 # Spring 2020
 - Raise international student funding concerns (due to Covid-19) with the department
 - Add wiki resources on advising, TAing and productivity under Covid-19, mental health resources, and more (see the navigation bar!)
