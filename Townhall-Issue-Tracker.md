@@ -1,4 +1,4 @@
-### Organization: THIS IS A TEST
+### Organization: 
 
 This document is organized as follows
 - The first section is a log of townhalls with links to each townhall's notes, in reverse chronological order (newest at the top)
@@ -46,6 +46,14 @@ Outstanding issues
 - Raising awareness of mental health problems and resources for students.
   - *raised:* [Winter 2021](https://docs.google.com/document/d/1M3k_MFq__rFWPbKMdHuyTh4ZN4mSoGksoYaFORy4sxg/edit) townhall
 
+- Having students on each committee faculty hiring and student admission  
+  - *raised:* [Summer 2020]
+
+- Department anonymous survey 
+  - *raised:* [Summer 2020]
+
+- Lab Rotation
+  - *raised:* [Summer 2020]
 
 <br></br>
 
