@@ -62,7 +62,7 @@ Addressed issues
 - Workshops for helping graduating students on job search
 - Providing funding to CSSI as a way to build community
 - Diversity committee thinking about student concerns
-- Buying GPU machines for a dept cluster
+- Buying GPU machines for a department cluster
 - Revising grad student review process
 - Expanded incoming student orientation
 - Funding: figuring out TAship allocations
