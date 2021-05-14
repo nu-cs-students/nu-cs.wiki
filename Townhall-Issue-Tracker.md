@@ -47,13 +47,13 @@ Outstanding issues
   - *raised:* [Winter 2021](https://docs.google.com/document/d/1M3k_MFq__rFWPbKMdHuyTh4ZN4mSoGksoYaFORy4sxg/edit) townhall
 
 - Having students on each committee faculty hiring and student admission  
-  - *raised:* [Summer 2020]
+  - *raised:* [Summer 2020](https://docs.google.com/document/d/1zD0pGYVtUtyd3XvvW2tuPSbk3QUC-U7twUAIXZUo-BE/edit?usp=sharing)
 
 - Department anonymous survey 
-  - *raised:* [Summer 2020]
+  - *raised:* [Summer 2020](https://docs.google.com/document/d/1zD0pGYVtUtyd3XvvW2tuPSbk3QUC-U7twUAIXZUo-BE/edit?usp=sharing)
 
 - Lab Rotation
-  - *raised:* [Summer 2020]
+  - *raised:* [Summer 2020](https://docs.google.com/document/d/1zD0pGYVtUtyd3XvvW2tuPSbk3QUC-U7twUAIXZUo-BE/edit?usp=sharing)
 
 <br></br>
 
