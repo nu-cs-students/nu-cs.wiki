@@ -59,5 +59,19 @@ Outstanding issues
 
 Addressed issues
 ----------------
+- Workshops for helping graduating students on job search
+- Providing funding to CSSI as a way to build community
+- Diversity committee thinking about student concerns
+- Buying GPU machines for a dept cluster
+- Revising grad student review process
+- Expanded incoming student orientation
+- Funding: figuring out TAship allocations
+- Invited talks, panels, recruitment events from industry labs
+- Students are now added to the Graduate Enhancement Committee 
+- Set up diversity comm. 
+- Sent faculty to training 
+- Began broader discussion on diversity at faculty retreat 
+- Introducing the revamped Annual PhD review process 
+
 
 
