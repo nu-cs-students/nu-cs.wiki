@@ -1,15 +1,15 @@
 Interested in joining CSPAC? Send us an email at `cspac@u.northwestern.edu`!
 
 # Current Members
-* Alex Owens
-* Aravind Reddy
-* Jacob Kelter
-* JaCoya Thompson
-* Maryam Hedayati
 * Paula Kayongo
-* Qinjie Lin
+* Jacob Kelter
+* Aravind Reddy
 
 # Past Members
+* Maryam Hedayati
+* Qinjie Lin
+* Alex Owens
+* JaCoya Thompson
 * Stephanie Jones
 * Lukas Lazarek
 * Madhav Suresh
