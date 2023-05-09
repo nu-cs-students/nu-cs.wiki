@@ -106,7 +106,7 @@ This year, CSPAC is launching a program to match incoming students with peers in
 
 ### *Graduate manual?*
 
-The graduate manual is the main document describing the timeline and requirements of your degree, including things like course requirements, qualifying exams, and much more. Find the latest version of the manual [*on this page*](https://www.mccormick.northwestern.edu/computer-science/academics/graduate/phd/curriculum.html#grad).
+The graduate manual is the main document describing the timeline and requirements of your degree, including things like course requirements, qualifying exams, and much more. Find the latest version of the CS manual [*on this page*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf).
 
 ### *Where can I find a map of campus? Where is building X?*
 
@@ -164,7 +164,7 @@ We can work on making one, perhaps with your help. For starters, here’s a poss
 
 -   With the help of your faculty advocate, pick courses for your first quarter
 
--   Read through the [*graduate manual*](https://www.mccormick.northwestern.edu/computer-science/academics/graduate/phd/curriculum.html#grad) (in particular the section for your track) and take note of the requirements so you can track your progress
+-   Read through the [*graduate manual*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf) (in particular the section for your track) and take note of the requirements so you can track your progress
 
 -   Read through the [*TGS PhD requirements*](https://www.tgs.northwestern.edu/academic-policies-procedures/policies/phd-degree-requirements.html) and take notes so you can track your progress
 
