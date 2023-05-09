@@ -106,7 +106,7 @@ This year, CSPAC is launching a program to match incoming students with peers in
 
 ### *Graduate manual?*
 
-The graduate manual is the main document describing the timeline and requirements of your degree, including things like course requirements, qualifying exams, and much more. Find the latest version of the CS manual [*on this page*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf).
+The graduate manual is the main document describing the timeline and requirements of your degree, including things like course requirements, qualifying exams, and much more. Find the latest version of the CS manual [*on this page*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf). Additionally, the CS + LS manual is [*here*](https://csls.sesp.northwestern.edu/res/handbook.pdf) and the TSB manual is [*here*](https://media.soc.northwestern.edu/socwp-aws/sites/48/2023/02/17110309/Final-TSB-Handbook-2022-2023.pdf).
 
 ### *Where can I find a map of campus? Where is building X?*
 
@@ -124,11 +124,7 @@ Yes!
 
 ### *What if starting in the Fall isn’t going to work for me? Can I defer to a later quarter?*
 
-Yes, [*TGS enrollment policies*](https://www.tgs.northwestern.edu/admission/admission-decision-enrollment/) allow admitted students to defer enrollment to any quarter up to a year from the original admission quarter. If you want to do this, TGS says that you should accept their offer of admission and then contact the CS department ([*DGS (Peter Dinda)*](http://dgs@cs.northwestern.edu)) who can help you organize the deferral with TGS.
-
-### *When will we know if/when things will start going back to (some kind of) normal? (wrt the pandemic)*
-
-Nobody really knows, unfortunately. The current assumption is that programs which can operate remotely (like CS) will continue operating mostly remotely for the foreseeable future. The best thing to do is to read your student email which will get announcements from the university and the department about reopening plans, and to [*check the university covid page*](https://www.northwestern.edu/coronavirus-covid-19-updates/).
+Yes, [*TGS enrollment policies*](https://www.tgs.northwestern.edu/admission/admission-decision-enrollment/) allow admitted students to defer enrollment to any quarter up to a year from the original admission quarter. If you want to do this, TGS says that you should accept their offer of admission and then contact the CS department DGS Konstantin Makarychev (email: dgs-phd@cs.northwestern.edu) who can help you organize the deferral with TGS.
 
 ### *How does parking work on and around campus?*
 
@@ -164,7 +160,7 @@ We can work on making one, perhaps with your help. For starters, here’s a poss
 
 -   With the help of your faculty advocate, pick courses for your first quarter
 
--   Read through the [*graduate manual*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf) (in particular the section for your track) and take note of the requirements so you can track your progress
+-   Read through the [*CS graduate manual*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf) (in particular the section for your track) and take note of the requirements so you can track your progress. Additionally if you're in CS + LS, check out [*their manual*](https://csls.sesp.northwestern.edu/res/handbook.pdf) and if you're in TSB check out [*their manual*](https://media.soc.northwestern.edu/socwp-aws/sites/48/2023/02/17110309/Final-TSB-Handbook-2022-2023.pdf)
 
 -   Read through the [*TGS PhD requirements*](https://www.tgs.northwestern.edu/academic-policies-procedures/policies/phd-degree-requirements.html) and take notes so you can track your progress
 
