@@ -1,11 +1,17 @@
 Interested in joining CSPAC? Send us an email at `cspac@u.northwestern.edu`!
 
 # Current Members
+* Donna Hooshmand
+* Matthew vonAllmen
+* Melissa Chen
+* Nathan Greiner
+* Vaidehi Srinivas
+* Walker Demel
+
+# Past Members
 * Paula Kayongo
 * Jacob Kelter
 * Aravind Reddy
-
-# Past Members
 * Maryam Hedayati
 * Qinjie Lin
 * Alex Owens
