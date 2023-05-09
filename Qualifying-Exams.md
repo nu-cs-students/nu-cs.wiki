@@ -1,11 +1,11 @@
 There are 4 different possible qualifying exams that a CS PhD student can take:
-* Computer Systems
-* Computing, Algorithms, and Applications
-* Cognitive Systems
-* Graphics and Interactive Media
+* Theory
+* Systems
+* Artificial Intelligence
+* Interfaces
 
 
-For specific details on each of these exams, refer to the [Graduate Study Manual](https://www.mccormick.northwestern.edu/computer-science/documents/graduate/eecs-graduate-manual.pdf).
+For specific details on each of these exams, refer to the [Graduate Study Manual](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf).
 
 Notes and Hints:
 * Typically, you want to take your exam before the end of your second year
