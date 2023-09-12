@@ -23,7 +23,7 @@
 
 ## Funding and finances
 * [Scholarships and taxes](https://github.com/nu-cspac/nu-cs/wiki/Scholarships-and-taxes)
-* [Fellowship Information](https://www.cs.cmu.edu/~gradfellowships/)
+* [Fellowship Information](https://docs.google.com/document/d/1KAeZR7deYhBQVxCTkcTwcWXIB9---U_bkLHqnqN8w8E/edit#heading=h.ytzt3hs63ffq)
 
 ## CSPAC
 * [About CSPAC](http://cspac.cs.northwestern.edu/)
