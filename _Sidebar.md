@@ -20,6 +20,7 @@
 * [Spring 2020 Remote TA Guide](https://github.com/nu-cspac/nu-cs/blob/master/guides/remote-teaching.md)
 * [Consider taking courses beyond CS](https://github.com/nu-cspac/nu-cs/wiki/Consider-courses-beyond-the-CS-department)
 * [FAQs](https://github.com/nu-cspac/nu-cs/wiki/Big-list-of-FAQs-about-life-as-a-NU-CS-grad-student)
+* [DEI Minutes](https://github.com/nu-cspac/nu-cs/wiki/DEI-Minutes)
 
 ## Funding and finances
 * [Scholarships and taxes](https://github.com/nu-cspac/nu-cs/wiki/Scholarships-and-taxes)
