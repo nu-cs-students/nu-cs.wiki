@@ -1,0 +1,10 @@
+CSPAC is excited to present DEI minutes, where we quickly introduce one topic related to diversity, equity, and inclusion in order to open conversations in our community about how to support each other. Our DEI minutes are adapted from and with the support of students in the Chemistry and Materials Science department at Northwestern.
+
+Below, you can find slides from previous DEI minutes:
+
+- May 8: [Allyship](https://chemistry.northwestern.edu/documents/allyship.pdf)
+- May 10: [Mental Health](https://chemistry.northwestern.edu/documents/mental-health.pdf)
+- May 17: [Universal Design](https://chemistry.northwestern.edu/documents/universal-design.pdf)
+- May 22: [Non-gendered Language](https://chemistry.northwestern.edu/documents/non-gendered-language.pdf)
+
+If you have a DEI minute topic to suggest, are interested in presenting a minute, or want to support further dialogue on these topics in the department, please reach out to CSPAC [via email](mailto:cspac@u.northwestern.edu).
