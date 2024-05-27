@@ -6,5 +6,6 @@ Below, you can find slides from previous DEI minutes:
 - May 10: [Mental Health](https://chemistry.northwestern.edu/documents/mental-health.pdf)
 - May 17: [Universal Design](https://chemistry.northwestern.edu/documents/universal-design.pdf)
 - May 22: [Non-gendered Language](https://chemistry.northwestern.edu/documents/non-gendered-language.pdf)
+- May 29: [Pride Month](https://chemistry.northwestern.edu/documents/pride-month.pdf)
 
 If you have a DEI minute topic to suggest, are interested in presenting a minute, or want to support further dialogue on these topics in the department, please reach out to CSPAC [via email](mailto:cspac@u.northwestern.edu).
