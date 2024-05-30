@@ -58,9 +58,9 @@ Some students look for a roommate to help keep costs down, you look for other No
 
 For information on NU housing for graduate students, please refer to the [*Graduate Housing website*](https://www.northwestern.edu/living/housing-options/graduate-housing/). The on- campus housing application is available online, but requires a NetID login. If your NetID is not yet activated, please contact the housing office and request an application via email.
 
-*Health Insurance ?*
+### *Health Insurance ?*
 
-NU requires all students to maintain health insurance while registered at the University. During the time you are registered at the University, you are required to enroll in the [*Aetna/Northwestern plan*](https://www.aetnastudenthealth.com/en/school/812845/members/enroll-waive-coverage.html). You may waive enrollment by providing evidence that you have health insurance coverage that is comparable for the entire period of registration. International students holding a F1 or J1 visa may not waive the Aetna/Northwestern plan.
+NU requires all students to maintain health insurance while registered at the University. As of 2024, NU subsidizes all cost of the university health insurance plan for PhD students! During the time you are registered at the University, you are required to enroll in the [*Aetna/Northwestern plan*](https://www.aetnastudenthealth.com/en/school/812845/members/enroll-waive-coverage.html). You may waive enrollment by providing evidence that you have health insurance coverage that is comparable for the entire period of registration. International students holding a F1 or J1 visa may not waive the Aetna/Northwestern plan.
 
 ### *Mental Health Wellness?*
 
