@@ -3,7 +3,7 @@
 ## CS policies
 * [Qualifying Exams](https://github.com/nu-cspac/nu-cs/wiki/Qualifying-Exams)
 * [English Proficiency Requirement for International Student](https://github.com/nu-cspac/nu-cs/wiki/English-Proficiency-Requirement-for-International-Student)
-* [Reimbursements](https://github.com/nu-cspac/nu-cs-wiki/wiki/Reimbursements)
+* [Reimbursements](https://www.mccormick.northwestern.edu/computer-science/resources/reimbursements.html)
 
 ## Advising guides
 * [Picking advisors](https://github.com/nu-cspac/nu-cs/wiki/Picking-advisors)
