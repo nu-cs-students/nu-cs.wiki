@@ -10,6 +10,7 @@ Interested in joining CSPAC? Send us an email at `cspac@u.northwestern.edu`!
 * Mandi Cai
 * Yinmiao Li
 * Atmn Patel
+* Lily Ge
 
 # Past Members
 * Vsevolod Suchevskiy
