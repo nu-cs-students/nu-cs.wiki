@@ -14,6 +14,7 @@
 * [Productivity](https://github.com/nu-cspac/nu-cs/wiki/Productivity)
 
 ## Misc resources
+* [Community building] (https://github.com)
 * [Mental health resources](https://github.com/nu-cspac/nu-cs/wiki/Mental-health-resources)
 * [NU Parenting resources](https://github.com/nu-cspac/nu-cs/wiki/Parenting-resources-for-NU-students)
 * [Posting research advertisements](https://github.com/nu-cspac/nu-cs/wiki/Research-and-collaboration-advertisements)
