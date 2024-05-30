@@ -176,7 +176,7 @@ All TGS PhD students (you are one) are supported by TGS for their first year, so
 
 There are a couple of popular options for food on campus:
 
--   [*Manna Kitchen*]: very affordable vegetarian Indian food delivered to campus every weekday. Ordering is done via a whatsapp groupchat, reach out to Nathan Greiner if you're interested in being added!
+-   Manna Kitchen: very affordable vegetarian Indian food delivered to campus every weekday. Ordering is done via a whatsapp groupchat, reach out to Nathan Greiner if you're interested in being added!
 
 -   [*Kellogg Global Hub*](https://www.kellogg.northwestern.edu/facilities/global-hub.aspx): right next door to Mudd, has a handful of reasonably priced ($10-15 a meal) options like pizza, pre-made sushi, a salad bar, made-to-order sandwiches, and a rotating stall.
 
