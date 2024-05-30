@@ -72,9 +72,3 @@ The individual steps to complete are as follows:
     2. If you didn't put in a chartstring and you have the little red flag, it will say "Error"; that's fine.
 14. Forward the approval email from your advisor (step 2) to Colleen to ask her to submit the report, include name and employee ID.
 
-# Other types of reimbursement
-The process for being reimbursed for other types of expenses (e.g. events) is similar to the above process for travel, with minor variations:
-- No need to include the USGA per diem rate information
-- If there is no expense supervisor and you know a chartstring already, no need for written approval
-
-_TODO: verify accuracy_
