@@ -22,6 +22,7 @@
 * [Consider taking courses beyond CS](https://github.com/nu-cspac/nu-cs/wiki/Consider-courses-beyond-the-CS-department)
 * [FAQs](https://github.com/nu-cspac/nu-cs/wiki/Big-list-of-FAQs-about-life-as-a-NU-CS-grad-student)
 * [DEI Minutes](https://github.com/nu-cspac/nu-cs/wiki/DEI-Minutes)
+* [CS Department Staff](https://www.mccormick.northwestern.edu/computer-science/people/staff.html)
 
 ## Funding and finances
 * [Scholarships and taxes](https://github.com/nu-cspac/nu-cs/wiki/Scholarships-and-taxes)
