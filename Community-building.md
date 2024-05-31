@@ -16,11 +16,11 @@ The Henry Crown Sport Pavilion (a.k.a SPAC) holds daily group exercise classes, 
 
 * ## Other Student Organizations and Affinity Groups
 
-Northwestern has many student orgs, cultural, affinity, and hobby-based groups that you can check out and attend events. Additionally, [Norris University Center](https://www.northwestern.edu/norris/) provides spaces for community engagement and cultural inclusion, hosting various events across the quarter. Norris also has a [Game Room](https://www.northwestern.edu/norris/arts-recreation/game-room/using-the-game-room.html) that is free to Northwestern students, and includes an E-Sport lounge for students to play together.
+Northwestern has many student orgs, cultural, affinity, and hobby-based groups that you can check out and attend events of (and perhaps invite friends to also join you). Additionally, [Norris University Center](https://www.northwestern.edu/norris/) provides spaces for community engagement and cultural inclusion, hosting various events across the quarter. Norris also has a [Game Room](https://www.northwestern.edu/norris/arts-recreation/game-room/using-the-game-room.html) that is free to Northwestern students, and includes an E-Sport lounge for students to play together.
 
 * ## You!
 
-Reach out and invite peers to enjoy a nice cup of coffee/tea or lunch together once in while! Putting some efforts and showing initiative goes a long way. The PhD process is a considerable part of our social and professional life, and the connections we make along the way can last a lifetime.
+Reach out and invite others to enjoy a nice cup of coffee/tea or lunch together once in while! Putting some efforts and showing initiative goes a long way. The PhD process is a considerable part of our social and professional life, and the connections we make along the way can last a lifetime.
 
 
 
