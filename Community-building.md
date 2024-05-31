@@ -1,5 +1,3 @@
-# * **[Being edited by Maryam A.]**
-
 One of the most important aspects of health includes social wellbeing. Here are some tips and opportunities on fostering a sense of community. 
 
 * ## CSSI-hosted Events
@@ -18,11 +16,11 @@ The Henry Crown Sport Pavilion (a.k.a SPAC) holds daily group exercise classes, 
 
 * ## Other Student Organizations and Affinity Groups
 
-Northwestern has many student orgs and cultural/affinity groups that you can check out and attend events. [Norris University Center](https://www.northwestern.edu/norris/) provides spaces for community engagement and cultural inclusion, hosting various events across the quarter. Norris also has a [Game Room](https://www.northwestern.edu/norris/arts-recreation/game-room/using-the-game-room.html) that is free to Northwestern students, and includes an E-Sport lounge for students to play together.
+Northwestern has many student orgs, cultural, affinity, and hobby-based groups that you can check out and attend events. Additionally, [Norris University Center](https://www.northwestern.edu/norris/) provides spaces for community engagement and cultural inclusion, hosting various events across the quarter. Norris also has a [Game Room](https://www.northwestern.edu/norris/arts-recreation/game-room/using-the-game-room.html) that is free to Northwestern students, and includes an E-Sport lounge for students to play together.
 
 * ## You!
 
-Reach out and invite a few peers to enjoy a cup of coffee/tea together once in while! 
+Reach out and invite a few peers to enjoy a cup of coffee/tea together once in while! Putting some efforts and showing initiative goes a long way. The PhD process is a considerable part of our professional life, and the social connections we make along the way can last a lifetime.
 
 
 
