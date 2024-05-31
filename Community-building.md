@@ -10,11 +10,15 @@ The Computer Science PhD Advisory Council (a.k.a **CSPAC**) reserves a meeting r
 
 * ## Welcome back/End of year BBQ
 
-CSPAC/CSSI host two barbecue gatherings each year, one at the beginning and one near the end of each academic year, with vegetarian and vegan options also available.
+CSPAC/CSSI host two barbecue gatherings each year, one at the beginning and one near the end of each academic year, with vegetarian and vegan options also available. Keep an eye out for the email with info and RSVP details each year.
 
 * ## Group Exercise Classes at the SPAC
 
-The Henry Crown Sport Pavilion (a.k.a SPAC) holds daily group exercise classes, open to and free for all registered Northwestern students. You can check the schedule, room location, and classes offered [here](https://nurecreation.com/sports/groupx/schedule). Classes offered have a ton of variety, including but not limited to Yoga, Dance, Pilates, swimming (Aqua Fitness), etc. Group classes are a great way to maintain a healthy mind and body, and connect with the broader Northwestern community.
+The Henry Crown Sport Pavilion (a.k.a SPAC) holds daily group exercise classes, open to and free for all registered Northwestern students. You can check the schedule, room location, and classes offered [here](https://nurecreation.com/sports/groupx/schedule). Classes offered have a ton of variety, including but not limited to Yoga, Dance, Pilates, swimming (Aqua Fitness), etc. Group classes are a great way to maintain a healthy mind and body, and connect with the broader Northwestern community. No RSVP is required for the Group Exercise classes, you just drop in! (If you need to find your way in SPAC, the student employees at the front desk where they scan your Wildcard can guide you to the right location.)
+
+* ## Other Student Organizations and Affinity Groups
+
+
 
 To mention:
 
