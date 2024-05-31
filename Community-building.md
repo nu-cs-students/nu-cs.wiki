@@ -1,4 +1,4 @@
-# * **[Being edited by Maryam]**
+# * **[Being edited by Maryam A.]**
 
 One of the most important aspects of health includes social wellbeing. Here are some tips and opportunities on fostering a sense of community. 
 
