@@ -23,6 +23,7 @@
 * [FAQs](https://github.com/nu-cspac/nu-cs/wiki/Big-list-of-FAQs-about-life-as-a-NU-CS-grad-student)
 * [DEI Minutes](https://github.com/nu-cspac/nu-cs/wiki/DEI-Minutes)
 * [CS Department Staff](https://www.mccormick.northwestern.edu/computer-science/people/staff.html)
+* [Map to Coralie](https://github.com/nu-cspac/nu-cs/wiki/Map-to-Coralie-(and-connectors-of-north-campus))
 
 ## Funding and finances
 * [Scholarships and taxes](https://github.com/nu-cspac/nu-cs/wiki/Scholarships-and-taxes)
