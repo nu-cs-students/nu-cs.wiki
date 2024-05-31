@@ -14,14 +14,15 @@ CSPAC/CSSI host two barbecue gatherings each year, one at the beginning and one 
 
 * ## Group Exercise Classes at the SPAC
 
-The Henry Crown Sport Pavilion (a.k.a SPAC) holds daily group exercise classes, open to and free for all registered Northwestern students. You can check the schedule, room location, and classes offered [here](https://nurecreation.com/sports/groupx/schedule). Classes offered have a ton of variety, including but not limited to Yoga, Dance, Pilates, swimming (Aqua Fitness), etc. Group classes are a great way to maintain a healthy mind and body, and connect with the broader Northwestern community. No RSVP is required for the Group Exercise classes, you just drop in at the scheduled class time! (If you need to find your way in SPAC, the student employees at the front desk where they scan your Wildcard can guide you to the right location.)
+The Henry Crown Sport Pavilion (a.k.a SPAC) holds daily group exercise classes, open to and free for all registered Northwestern students. You can check the schedule, room location, and classes offered [here](https://nurecreation.com/sports/groupx/schedule). Classes offered have a ton of variety, including but not limited to Yoga, Dance, Pilates, Swim (Aqua Fitness), etc. Group classes are a great way to maintain a healthy mind and body, and connect with the broader Northwestern community. No RSVP is required for the Group Exercise classes, you just drop in at the scheduled class time! (If you need to find your way in SPAC, the student employees at the front desk where they scan your Wildcard can guide you to the right location.)
 
 * ## Other Student Organizations and Affinity Groups
 
+Northwestern has many student orgs and cultural/affinity groups that you can check out and attend events. [Norris University Center](https://www.northwestern.edu/norris/) provides spaces for community engagement and cultural inclusion, hosting various events across the quarter. Norris also has a [Game Room](https://www.northwestern.edu/norris/arts-recreation/game-room/using-the-game-room.html) that is free to Northwestern students, and includes an E-Sport lounge for students to play together.
 
+* ## You!
 
-To mention:
+Reach out and invite a few peers to enjoy a cup of coffee/tea together once in while! 
 
-Norris Events and Orgs
 
 
