@@ -20,7 +20,7 @@ Northwestern has many student orgs, cultural, affinity, and hobby-based groups t
 
 * ## You!
 
-Reach out and invite others to enjoy a nice cup of coffee/tea or lunch together once in while! Putting some efforts and showing initiative goes a long way. The PhD process is a considerable part of our social and professional life, and the connections we make along the way can last a lifetime.
+Reach out and invite others to enjoy a nice cup of coffee/tea or lunch together once in while! Putting effort and showing initiative goes a long way. Even though we can be very busy as graduate students (and might be turned down when reaching out on occasion/have to turn down invitations), it would be particularly valuable to invest time in connecting with others and establishing a community. The PhD process is a considerable part of our social and professional life, and the connections we make along the way can last a lifetime.
 
 
 
