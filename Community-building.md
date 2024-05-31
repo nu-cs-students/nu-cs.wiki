@@ -3,17 +3,21 @@
 One of the most important aspects of health includes social wellbeing. Here are some tips and opportunities on fostering a sense of community. 
 
 * ## CSSI-hosted Events
-The Computer Science Social Initiative (a.k.a **CSSI**) is a student organization that plans various fun social events ranging from Arts and Crafts/game nights to field trips to museums, sights, and dinner in Chicago. You'll receive emails about upcoming events to RSVP and attend. CSSI events are great for meeting other CS++ PhD students and connect with your peers.
+The Computer Science Social Initiative (a.k.a **CSSI**) is a student organization that plans various fun social events ranging from Arts and Crafts/Game Nights to field trips to museums, sights, and dinner in Chicago. You'll receive emails about upcoming events to RSVP and attend. CSSI events are great for meeting other CS++ PhD students and connect with your peers.
 
 * ## Lunch Club
-The Computer Science PhD Advisory Council (a.k.a **CSPAC**) reserves a meeting room in Mudd twice a week (Tuesdays and Thursdays at 12:00 pm) for CS++ community to eat lunch together. About once a month (and potentially more often in the future), the lunch is paid for by CSPAC. Be sure to join the **[#lunch-club](https://nucsphd.slack.com/archives/C06L6LZG1BM)** channel on our CS PhD Slack workspace to get the latest info on the location and other details each week. With weather being nice, the the location is sometimes changed to be outside so we can both enjoy the weather and each other's company.
+The Computer Science PhD Advisory Council (a.k.a **CSPAC**) reserves a meeting room in Mudd twice a week (Tuesdays and Thursdays at 12:00 pm) for CS++ community to eat their lunch together. About once a month (and potentially more often in the future), the lunch is paid for by CSPAC. Be sure to join the **[#lunch-club](https://nucsphd.slack.com/archives/C06L6LZG1BM)** channel on our CS PhD Slack workspace to get the latest info on the location and other details each week. With weather being nice, the location is sometimes changed to be outside so we can both enjoy the weather and each other's company.
+
+* ## Welcome back/End of year BBQ
+
+CSPAC/CSSI host two barbecue gatherings each year, one at the beginning and one near the end of each academic year, with vegetarian and vegan options also available.
+
+* ## Group Exercise Classes at the SPAC
+
+The Henry Crown Sport Pavilion (a.k.a SPAC) holds daily group exercise classes, open to and free for all registered Northwestern students. You can check the schedule, room location, and classes offered [here](https://nurecreation.com/sports/groupx/schedule). Classes offered have a ton of variety, including but not limited to Yoga, Dance, Pilates, swimming (Aqua Fitness), etc. Group classes are a great way to maintain a healthy mind and body, and connect with the broader Northwestern community.
 
 To mention:
 
-
-
-Welcome back/End of year BBQ
-
 Norris Events and Orgs
 
-SPAC Group Ex
+
