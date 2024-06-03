@@ -18,6 +18,23 @@ The Henry Crown Sport Pavilion (a.k.a SPAC) holds daily group exercise classes, 
 
 Northwestern has many student orgs, cultural, affinity, and hobby-based groups that you can check out and attend events of (and perhaps invite friends to also join you). Additionally, [Norris University Center](https://www.northwestern.edu/norris/) provides spaces for community engagement and cultural inclusion, hosting various events across the quarter. Norris also has a [Game Room](https://www.northwestern.edu/norris/arts-recreation/game-room/using-the-game-room.html) that is free to Northwestern students, and includes an E-Sport lounge for students to play together.
 
+A few resources to also check out:
+
+* Within CS++
+   * CSPAC, CSSI, Graduate Women in Computing (GWiC), Code’N’Color  
+   * NU Tech Ethics Initiative
+* Beyond CS++
+   * Black Graduate Student Association (BGSA), Chicago Graduate Student Association (CGSA), Comunidad Latinx (CLX), and Queer Pride Graduate Student Association (QPGSA)
+   * Center for Civic Engagement (CCE), Graduate Engagement Opportunity (GEO) Program, Northwestern Prison Education Program (NPEP), Social Justice Education programs
+
+TGS Office of Diversity & Inclusion (ODI), Women’s Center, Religious & Spiritual Life
+
+* [NU Recreation](https://nurecreation.com/index.aspx)
+* [WildCat Connections](https://northwestern.campuslabs.com/engage/) is directory of student orgs 
+
+
+
+
 * ## You!
 
 Reach out and invite others to enjoy a nice cup of coffee/tea or lunch together once in while! Putting effort and showing initiative goes a long way. Even though we can be very busy as graduate students (and might be turned down when reaching out on occasion/have to turn down invitations), it would be particularly valuable to invest time in connecting with others and establishing a stronger sense of community. The PhD process is a considerable part of our social and professional life, and the connections we make along the way can last a lifetime.
