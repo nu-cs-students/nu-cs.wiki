@@ -26,11 +26,10 @@ A few resources to also check out:
 * Beyond CS++
    * Black Graduate Student Association (BGSA), Chicago Graduate Student Association (CGSA), Comunidad Latinx (CLX), and Queer Pride Graduate Student Association (QPGSA)
    * Center for Civic Engagement (CCE), Graduate Engagement Opportunity (GEO) Program, Northwestern Prison Education Program (NPEP), Social Justice Education programs
-
-TGS Office of Diversity & Inclusion (ODI), Women’s Center, Religious & Spiritual Life
-
-* [NU Recreation](https://nurecreation.com/index.aspx)
+  * TGS Office of Diversity & Inclusion (ODI), Women’s Center, Religious & Spiritual Life
 * [WildCat Connections](https://northwestern.campuslabs.com/engage/) is directory of student orgs 
+* [NU Recreation](https://nurecreation.com/index.aspx)
+
 
 
 
