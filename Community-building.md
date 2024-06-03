@@ -18,7 +18,7 @@ The Henry Crown Sport Pavilion (a.k.a SPAC) holds daily group exercise classes, 
 
 Northwestern has many student orgs, cultural, affinity, and hobby-based groups that you can check out and attend events of (and perhaps invite friends to also join you). Additionally, [Norris University Center](https://www.northwestern.edu/norris/) provides spaces for community engagement and cultural inclusion, hosting various events across the quarter. Norris also has a [Game Room](https://www.northwestern.edu/norris/arts-recreation/game-room/using-the-game-room.html) that is free to Northwestern students, and includes an E-Sport lounge for students to play together.
 
-A few resources to also check out:
+A few orgs/resources to also check out:
 
 * Within CS++
    * CSPAC, CSSI, Graduate Women in Computing (GWiC), Code’N’Color  
@@ -29,6 +29,7 @@ A few resources to also check out:
   * TGS Office of Diversity & Inclusion (ODI), Women’s Center, Religious & Spiritual Life
 * [WildCat Connections](https://northwestern.campuslabs.com/engage/) is directory of student orgs 
 * [NU Recreation](https://nurecreation.com/index.aspx)
+* [Northwestern Division of Student Affairs](https://www.northwestern.edu/studentaffairs/)
 
 
 
