@@ -21,8 +21,8 @@ Northwestern has many student orgs, cultural, affinity, and hobby-based groups t
 A few orgs/resources to also check out:
 
 * Within CS++
-   * CSPAC, CSSI, Graduate Society of Women in Engineering GradSWE, Graduate Women in Computing (GWiC), Code’N’Color 
-      * Make sure to check out the webpage/IG pages of the orgs you're interested in and get on their email listserv to get notified about their scheduled events. 
+   * CSPAC, CSSI, [Graduate Society of Women in Engineering (GradSWE)](https://sites.northwestern.edu/gradswe/index/), Graduate Women in Computing (GWiC), Code’N’Color 
+      * Make sure to check out the webpage/IG pages of the orgs you're interested in and get on their email listserv to get notified about their scheduled events. Some orgs also have a Google calendar that you can import to your calendar.
    * NU Tech Ethics Initiative
 * Beyond CS++
    * Black Graduate Student Association (BGSA), Chicago Graduate Student Association (CGSA), Comunidad Latinx (CLX), and Queer Pride Graduate Student Association (QPGSA)
