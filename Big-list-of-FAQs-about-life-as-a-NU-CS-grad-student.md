@@ -106,7 +106,7 @@ This year, CSPAC is launching a program to match incoming students with peers in
 
 ### *Graduate manual?*
 
-The graduate manual is the main document describing the timeline and requirements of your degree, including things like course requirements, qualifying exams, and much more. Find the latest version of the CS manual [*on this page*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf). Additionally, the CS + LS manual is [*here*](https://csls.sesp.northwestern.edu/res/handbook.pdf) and the TSB manual is [*here*](https://media.soc.northwestern.edu/socwp-aws/sites/48/2023/02/17110309/Final-TSB-Handbook-2022-2023.pdf). Finally, if you're on the Computer Engineering track, your manual is [*here*](https://www.mccormick.northwestern.edu/electrical-computer/documents/2022-23-ce-graduate-manual_edited-august-2022.pdf).
+The graduate manual is the main document describing the timeline and requirements of your degree, including things like course requirements, qualifying exams, and much more. Find the latest version of the CS manual [*on this page*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf). Additionally, the TSB manual is [*here*](https://media.soc.northwestern.edu/socwp-aws/sites/48/2023/02/17110309/Final-TSB-Handbook-2022-2023.pdf) and the Computer Engineering manual is [*here*](https://www.mccormick.northwestern.edu/electrical-computer/documents/2022-23-ce-graduate-manual_edited-august-2022.pdf).
 
 ### *Where can I find a map of campus? Where is building X?*
 
@@ -160,7 +160,7 @@ We can work on making one, perhaps with your help. For starters, here’s a poss
 
 -   With the help of your faculty advocate, pick courses for your first quarter
 
--   Read through the [*CS graduate manual*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf) (in particular the section for your track) and take note of the requirements so you can track your progress. Additionally if you're in CS + LS, check out [*their manual*](https://csls.sesp.northwestern.edu/res/handbook.pdf), if you're in TSB check out [*their manual*](https://media.soc.northwestern.edu/socwp-aws/sites/48/2023/02/17110309/Final-TSB-Handbook-2022-2023.pdf), and if you're on the Computer Engineering track check [*their manual*](https://www.mccormick.northwestern.edu/electrical-computer/documents/2022-23-ce-graduate-manual_edited-august-2022.pdf)
+-   Read through the [*CS graduate manual*](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/4730/files/2021/08/cs-phd-manual-2021-aug2.pdf) (in particular the section for your track) and take note of the requirements so you can track your progress. Additionally if you're in TSB check out [*their manual*](https://media.soc.northwestern.edu/socwp-aws/sites/48/2023/02/17110309/Final-TSB-Handbook-2022-2023.pdf), and if you're on the Computer Engineering track check [*their manual*](https://www.mccormick.northwestern.edu/electrical-computer/documents/2022-23-ce-graduate-manual_edited-august-2022.pdf)
 
 -   Read through the [*TGS PhD requirements*](https://www.tgs.northwestern.edu/academic-policies-procedures/policies/phd-degree-requirements.html) and take notes so you can track your progress
 
