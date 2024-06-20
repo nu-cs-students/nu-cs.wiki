@@ -1,6 +1,7 @@
 [Home](https://github.com/nu-cspac/nu-cs/wiki)
 
 ## CS policies
+* [Program Manuals](https://github.com/nu-cspac/nu-cs/wiki/PhD-Program-Manuals)
 * [Qualifying Exams](https://github.com/nu-cspac/nu-cs/wiki/Qualifying-Exams)
 * [English Proficiency Requirement for International Student](https://github.com/nu-cspac/nu-cs/wiki/English-Proficiency-Requirement-for-International-Student)
 * [Reimbursements](https://github.com/nu-cspac/nu-cs/wiki/Reimbursements)
