@@ -9,5 +9,6 @@ Below, you can find slides from previous DEI minutes:
 - May 29: [Pride Month](https://chemistry.northwestern.edu/documents/pride-month.pdf)
 - June 24: [Lab Counterculture](https://chemistry.northwestern.edu/documents/lab-counterculture.pdf)
 - August 28: [Resume Bias](https://chemistry.northwestern.edu/documents/resume-bias.pdf)
+- October 2: [Name Pronunciation](https://chemistry.northwestern.edu/documents/namepronunciation.pdf)
 
 If you have a DEI minute topic to suggest, are interested in presenting a minute, or want to support further dialogue on these topics in the department, please reach out to CSPAC [via email](mailto:cspac@u.northwestern.edu).
