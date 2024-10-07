@@ -2,6 +2,7 @@ CSPAC is excited to present DEI minutes, where we quickly introduce one topic re
 
 Below, you can find slides from previous DEI minutes:
 
+**2024:**
 - May 8: [Allyship](https://chemistry.northwestern.edu/documents/allyship.pdf)
 - May 10: [Mental Health](https://chemistry.northwestern.edu/documents/mental-health.pdf)
 - May 17: [Universal Design](https://chemistry.northwestern.edu/documents/universal-design.pdf)
@@ -11,5 +12,6 @@ Below, you can find slides from previous DEI minutes:
 - August 28: [Resume Bias](https://chemistry.northwestern.edu/documents/resume-bias.pdf)
 - October 2: [Name Pronunciation](https://chemistry.northwestern.edu/documents/namepronunciation.pdf)
 - October 3: [Colorblind Accessibility](https://chemistry.northwestern.edu/documents/colorblind-accessibility.pdf)
+- October 7: [Pronouns](https://docs.google.com/document/d/1WiwW68PUjKDpwYE9fu6pQkNB1O_suQZDREuWYM9iUQA/edit?usp=sharing)
 
 If you have a DEI minute topic to suggest, are interested in presenting a minute, or want to support further dialogue on these topics in the department, please reach out to CSPAC [via email](mailto:cspac@u.northwestern.edu).
