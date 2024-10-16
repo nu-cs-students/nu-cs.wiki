@@ -15,5 +15,6 @@ Below, you can find slides from previous DEI minutes:
 - October 7: [Pronouns](https://docs.google.com/document/d/1WiwW68PUjKDpwYE9fu6pQkNB1O_suQZDREuWYM9iUQA/edit?usp=sharing)
 - October 9: [Coming Out / Inviting In](https://docs.google.com/document/d/17SoqjWXyrwTHg9CBfuMCz5DWFGxP1VInGw3APGvmHRE/edit?usp=sharing)
 - October 14: [Domestic Violence Awareness Month](https://docs.google.com/document/d/1ZNCkZhI0nzkWqkq3kpztIIPi0atouloen5Si9URuOzg/edit?usp=sharing) _Content warning_
+- October 16: [Intersectionality and Identity](https://docs.google.com/document/d/1J01NC8gZj6v5eEvGKlJA4eYjPWAYAGuHGnY7K5wkv9Y/edit?usp=sharing)
 
 If you have a DEI minute topic to suggest, are interested in presenting a minute, or want to support further dialogue on these topics in the department, please reach out to CSPAC [via email](mailto:cspac@u.northwestern.edu).
