@@ -17,5 +17,6 @@ Below, you can find slides from previous DEI minutes:
 - October 14: [Domestic Violence Awareness Month](https://docs.google.com/document/d/1ZNCkZhI0nzkWqkq3kpztIIPi0atouloen5Si9URuOzg/edit?usp=sharing) _Content warning_
 - October 16: [Intersectionality and Identity](https://docs.google.com/document/d/1J01NC8gZj6v5eEvGKlJA4eYjPWAYAGuHGnY7K5wkv9Y/edit?usp=sharing)
 - October 18: [Implicit Bias in Technology](https://docs.google.com/document/d/1PtYO7GN4Edr1rtc2-ZmY5T9bcD3YC-8gv8QTu1deVxE/edit?usp=sharing)
+- October 25: [Busting the Leaky Pipeline Metaphor](https://docs.google.com/document/d/1DeyzJ97pFt2oG9H5OafxlhQmjzIdheSSwqij4XWNHgY/edit)
 
 If you have a DEI minute topic to suggest, are interested in presenting a minute, or want to support further dialogue on these topics in the department, please reach out to CSPAC [via email](mailto:cspac@u.northwestern.edu).
