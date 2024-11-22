@@ -3,6 +3,7 @@ CSPAC is excited to present DEI minutes, where we quickly introduce one topic re
 Below, you can find the scripts from previous DEI minutes, with resources and references linked at the bottom of each document.
 
 ### Fall 2024
+- November 18: [Land Acknowledgements](https://docs.google.com/document/d/1yC4RKezESeHZfaynqPlr8MLBJnpntDl_CB9nZI0lt1E/edit?usp=sharing)
 - November 13: [Transgender Day of Remembrance](https://docs.google.com/document/d/18xedTe3p7TSMajCVt0fluhsCn1DkF3RJhoHL14VZoT0/edit?usp=sharing)
 - November 6: [Neurodiversity](https://docs.google.com/document/d/1Wuhtr1wxfyM52FMN4JrEtEKqvRYIGIrJY8uigsB0ebc/edit?usp=sharing)
 - November 4: [Disability](https://docs.google.com/document/d/1M9bgJzryLqLIpxFu6_GTBCR5dtjVZdHDOQi_E4g-6e4/edit?usp=sharing)
