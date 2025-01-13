@@ -2,6 +2,9 @@ CSPAC is excited to present DEI minutes, where we quickly introduce one topic re
 
 Below, you can find the scripts from previous DEI minutes, with resources and references linked at the bottom of each document.
 
+### Winter 2025
+- January 13: [Allyship](https://docs.google.com/document/d/1XebBdjMi5UBpPs8gjfpWfQx3FNR70Bv4VZ1pPzS6Lw0/edit?usp=sharing)
+
 ### Fall 2024
 - December 4: [Allyship & identity (recruiting more writers and presenters)](https://docs.google.com/document/d/1tW9UtsPOZcC1lRFPoIKyzlWeXn_iV-f1kyw_vxiX63c/edit?usp=sharing)
 - December 2: [Mental Health (updated)](https://docs.google.com/document/d/1ZRjA7CiHlMNR9RQ8U00XaJVtj4guDlyFCgMrT42E85s/edit?usp=sharing)
