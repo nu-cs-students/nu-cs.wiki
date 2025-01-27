@@ -3,6 +3,7 @@ CSPAC is excited to present DEI minutes, where we quickly introduce one topic re
 Below, you can find the scripts from previous DEI minutes, with resources and references linked at the bottom of each document.
 
 ### Winter 2025
+- January 27: [Inclusion](https://docs.google.com/document/d/1gh0GXOPVrtO7nExrewQatNsN9IEWbRQ7R3fb_UwM3Os/edit?usp=sharing)
 - January 24: [Equity](https://docs.google.com/document/d/1R57XyHmbRQqPVgpmv4i869XaXVu87lfaHXgunESdRVQ/edit?usp=sharing)
 - January 15: [Diversity](https://docs.google.com/document/d/1Bg0byt314itqnuB1a2-14ilq8tR8lXOWe-gQkCKP2Q4/edit?usp=sharing)
 - January 13: [Allyship](https://docs.google.com/document/d/1XebBdjMi5UBpPs8gjfpWfQx3FNR70Bv4VZ1pPzS6Lw0/edit?usp=sharing)
