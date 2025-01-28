@@ -5,7 +5,7 @@ The log is in reverse chronological order (most recent quarter at the top).
 - Quarterly graduate student Town Hall 
 - Hosted lunch club (twice weekly social gathering for PhD students) 
 - Organizing buddy program for incoming students 
-- Started DEI minute: diversity, equity, and inclusion initiative where we present one minute before each seminar to encourage discussion in the department on these topics
+- Started Community Connections initiative where we present one minute before each seminar to encourage discussion in the department about care and support
 
 # Winter 2024
 - Worked with Kostya Makarychev (director of graduate studies) to get paid overleaf subscriptions for PhD students 
