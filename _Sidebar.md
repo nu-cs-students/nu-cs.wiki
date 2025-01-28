@@ -22,7 +22,7 @@
 * [Remote TA](https://github.com/nu-cspac/nu-cs/blob/master/guides/remote-teaching.md)
 * [Consider taking courses beyond CS](https://github.com/nu-cspac/nu-cs/wiki/Consider-courses-beyond-the-CS-department)
 * [FAQs](https://github.com/nu-cspac/nu-cs/wiki/Big-list-of-FAQs-about-life-as-a-NU-CS-grad-student)
-* [Community Connections](https://github.com/nu-cspac/nu-cs/wiki/DEI-Minutes)
+* [Community Connections](https://github.com/nu-cspac/nu-cs/wiki/Community-Connections)
 * [CS Department Staff](https://www.mccormick.northwestern.edu/computer-science/people/staff.html)
 * [Map to Coralie](https://github.com/nu-cspac/nu-cs/wiki/Map-to-Coralie-(and-connectors-of-north-campus))
 
