@@ -12,6 +12,7 @@ Below, you can find links to our scripts, slides, and resources.
 - [Diversity](https://docs.google.com/document/d/1Bg0byt314itqnuB1a2-14ilq8tR8lXOWe-gQkCKP2Q4/edit?usp=sharing)
 - [Domestic Violence Awareness Month](https://docs.google.com/document/d/1ZNCkZhI0nzkWqkq3kpztIIPi0atouloen5Si9URuOzg/edit?usp=sharing) _Content warning_
 - [Equity](https://docs.google.com/document/d/1R57XyHmbRQqPVgpmv4i869XaXVu87lfaHXgunESdRVQ/edit?usp=sharing)
+- [Implicit Bias](https://docs.google.com/document/d/1XFX_DLwYqOVdaVZE4pZ--kfMKg3BvPtPMyufEEPAH1w/edit?usp=sharing)
 - [Implicit Bias in Technology](https://docs.google.com/document/d/1PtYO7GN4Edr1rtc2-ZmY5T9bcD3YC-8gv8QTu1deVxE/edit?usp=sharing)
 - [Inclusion](https://docs.google.com/document/d/1gh0GXOPVrtO7nExrewQatNsN9IEWbRQ7R3fb_UwM3Os/edit?usp=sharing)
 - [Intersectionality and Identity](https://docs.google.com/document/d/1J01NC8gZj6v5eEvGKlJA4eYjPWAYAGuHGnY7K5wkv9Y/edit?usp=sharing)
