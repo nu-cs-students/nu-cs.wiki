@@ -5,6 +5,7 @@ Below, you can find links to our scripts, slides, and resources.
 - [Allyship](https://chemistry.northwestern.edu/documents/allyship.pdf)
 - [Allyship (updated)](https://docs.google.com/document/d/1XebBdjMi5UBpPs8gjfpWfQx3FNR70Bv4VZ1pPzS6Lw0/edit?usp=sharing)
 - [Allyship & identity (recruiting more writers and presenters)](https://docs.google.com/document/d/1tW9UtsPOZcC1lRFPoIKyzlWeXn_iV-f1kyw_vxiX63c/edit?usp=sharing)
+- [Being Comfortable with Being Uncomfortable](https://docs.google.com/document/d/10YXyTrI8Q8O0WefBwAHscTWMGGFSoFHz_snvVoPKRLA/edit?usp=sharing)
 - [Busting the Leaky Pipeline Metaphor](https://docs.google.com/document/d/1DeyzJ97pFt2oG9H5OafxlhQmjzIdheSSwqij4XWNHgY/edit)
 - [Colorblind Accessibility](https://chemistry.northwestern.edu/documents/colorblind-accessibility.pdf)
 - [Coming Out / Inviting In](https://docs.google.com/document/d/17SoqjWXyrwTHg9CBfuMCz5DWFGxP1VInGw3APGvmHRE/edit?usp=sharing)
