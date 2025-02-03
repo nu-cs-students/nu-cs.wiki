@@ -28,6 +28,7 @@ Below, you can find links to our scripts, slides, and resources.
 - [Pronouns](https://docs.google.com/document/d/1WiwW68PUjKDpwYE9fu6pQkNB1O_suQZDREuWYM9iUQA/edit?usp=sharing)
 - [Resume Bias](https://chemistry.northwestern.edu/documents/resume-bias.pdf)
 - [Transgender Day of Remembrance](https://docs.google.com/document/d/18xedTe3p7TSMajCVt0fluhsCn1DkF3RJhoHL14VZoT0/edit?usp=sharing)
+- [Sense of Belonging](https://docs.google.com/document/d/1UoPKZZbzGOvIHB5-THKvY9MR6sOqqJSoLHGzX-VvSY4/edit?usp=sharing)
 - [Universal Design](https://chemistry.northwestern.edu/documents/universal-design.pdf)
 
 If you have a Community Connections topic to suggest, are interested in presenting, notice an error in one of our scripts, or want to support further dialogue on these topics in the department, please reach out to CSPAC [via email](mailto:cspac@u.northwestern.edu). We are always eager to start conversations and collaborations!
