@@ -9,6 +9,7 @@ Below, you can find links to our scripts, slides, and resources.
 - [Busting the Leaky Pipeline Metaphor](https://docs.google.com/document/d/1DeyzJ97pFt2oG9H5OafxlhQmjzIdheSSwqij4XWNHgY/edit)
 - [Colorblind Accessibility](https://chemistry.northwestern.edu/documents/colorblind-accessibility.pdf)
 - [Coming Out / Inviting In](https://docs.google.com/document/d/17SoqjWXyrwTHg9CBfuMCz5DWFGxP1VInGw3APGvmHRE/edit?usp=sharing)
+- [Community](https://docs.google.com/document/d/1Tp2gmprTVYeDFscAIi40ABXbK7Mp2xmbhM4HkdAp5Eo/edit?usp=sharing)
 - [Disability](https://docs.google.com/document/d/1M9bgJzryLqLIpxFu6_GTBCR5dtjVZdHDOQi_E4g-6e4/edit?usp=sharing)
 - [Diversity](https://docs.google.com/document/d/1Bg0byt314itqnuB1a2-14ilq8tR8lXOWe-gQkCKP2Q4/edit?usp=sharing)
 - [Domestic Violence Awareness Month](https://docs.google.com/document/d/1ZNCkZhI0nzkWqkq3kpztIIPi0atouloen5Si9URuOzg/edit?usp=sharing) _Content warning_
