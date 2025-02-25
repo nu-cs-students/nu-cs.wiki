@@ -8,6 +8,7 @@ Below, you can find links to our scripts, slides, and resources.
 - [Allyship & identity (recruiting more writers and presenters)](https://docs.google.com/document/d/1tW9UtsPOZcC1lRFPoIKyzlWeXn_iV-f1kyw_vxiX63c/edit?usp=sharing)
 - [Being Comfortable with Being Uncomfortable](https://docs.google.com/document/d/10YXyTrI8Q8O0WefBwAHscTWMGGFSoFHz_snvVoPKRLA/edit?usp=sharing)
 - [Black History Month](https://docs.google.com/document/d/1r6gh-zR2a2hDEFRHdYKNK7GyyyVUHzJYRe8qQS9a1iU/edit?usp=sharing)
+- [Black Women in Computing](https://docs.google.com/document/d/1Ys17141kkzSK8cp_c-XGbH6JlPkMYCDHmShOuIRjN04/edit?usp=sharing)
 - [Building a Community of Care](https://docs.google.com/document/d/1TbagcTQWpicSJvohvOz-bKLMGsm3X2FwDNhj_GfjBeQ/edit?usp=sharing)
 - [Busting the Leaky Pipeline Metaphor](https://docs.google.com/document/d/1DeyzJ97pFt2oG9H5OafxlhQmjzIdheSSwqij4XWNHgY/edit)
 - [Colorblind Accessibility](https://chemistry.northwestern.edu/documents/colorblind-accessibility.pdf)
