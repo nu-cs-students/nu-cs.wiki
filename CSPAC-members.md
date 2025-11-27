@@ -1,17 +1,25 @@
 Interested in joining CSPAC? Send us an email at `cspac@u.northwestern.edu`!
 
 # Current Members
+* Chang Wang
 * Connie Chau
+* Jiahao Yu
+* Jessica Jeng
+* Maryam Azmandian
+* Matthew Casey
 * Melissa Chen
 * Mandi Cai
-* Charles Cui
-* Nathaniel Hejduk
+* Paul Zhang
+
 
 # Past Members
+* Yuchen Cao
+* YY Teng
+* Charles Cui
+* Nathaniel Hejduk
 * Donna Hooshmand
 * Nathan Greiner
 * Vaidehi Srinivas
-* Maryam Azmandian
 * Yinmiao Li
 * Atmn Patel
 * Lily Ge
