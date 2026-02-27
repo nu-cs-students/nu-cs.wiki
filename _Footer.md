@@ -1,0 +1,1 @@
+Note: As of 2026-02-27, we have moved the wiki to https://watsup.cs.northwestern.edu/wiki/. Refer to here for up-to-date information.
